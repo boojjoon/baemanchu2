@@ -1,0 +1,6 @@
+{
+  "name": "배만추 (Bae-Man-Chu)",
+  "description": "대학생들을 위한 공동 배달 서비스로, 배달비를 절약하고 커뮤니티를 형성할 수 있는 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
